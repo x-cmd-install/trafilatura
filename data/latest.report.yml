@@ -7,7 +7,7 @@ about:
   latestVersion: "v2.4.0"
   latestRelease: "v2.4.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T22:39:54Z
+  collectedAt: 2026-12-04T01:39:07Z
 timeline:
   created: 2019-04-08
   lastCommit: 2026-12-02
@@ -15,75 +15,75 @@ timeline:
   lastRelease: 2026-11-23
   lastPrerelease: 
 popularity:
-  star: 7281
+  star: 7283
   watcher: 32
-  fork: 530
+  fork: 533
   release: 44
   contributor: 121
-  pullRequest: 627
+  pullRequest: 628
   issue: 536
 language:
   Python: 1305483
 totalBytes: 1305483
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 1
-    mergedPR: 57
+    mergedPR: 54
     openPR: 11
     closedIssue: 31
     openIssue: 10
     commit: 64
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 2
-    mergedPR: 128
-    openPR: 14
-    closedIssue: 74
+    mergedPR: 126
+    openPR: 15
+    closedIssue: 72
     openIssue: 13
     commit: 126
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 3
     mergedPR: 146
-    openPR: 14
+    openPR: 15
     closedIssue: 74
     openIssue: 13
     commit: 149
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 5
-    mergedPR: 187
-    openPR: 14
+    mergedPR: 185
+    openPR: 15
     closedIssue: 86
     openIssue: 13
     commit: 187
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 5
     mergedPR: 198
-    openPR: 14
+    openPR: 15
     closedIssue: 109
     openIssue: 15
     commit: 200
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 5
-    mergedPR: 213
-    openPR: 14
-    closedIssue: 131
+    mergedPR: 212
+    openPR: 15
+    closedIssue: 130
     openIssue: 18
     commit: 215
 total:
   release: 44
   mergedPR: 487
-  openPR: 15
+  openPR: 16
   closedIssue: 493
   openIssue: 43
   commit: 1801
 ---
 path: /home/runner/.x-repo/github.com/adbar/trafilatura
-collectedAt: 2026-12-02T22:40:09Z
+collectedAt: 2026-12-04T01:39:21Z
 loc:
   Html:
     code: 819015
