@@ -14,12 +14,12 @@ x install trafilatura
 
 ## Code insight
 
-Total: **868,593** lines of code across **1140** files in the top 5 languages.
+Total: **868,600** lines of code across **1140** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Html | 819,015 | 24,251 | 174,554 | 1051 |
-| Python | 23,204 | 1,991 | 3,698 | 47 |
+| Python | 23,211 | 1,993 | 3,698 | 47 |
 | Json | 21,858 | 0 | 0 | 4 |
 | ReStructuredText | 3,739 | 0 | 2,374 | 35 |
 | Xml | 410 | 0 | 10 | 3 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.4.0` (2026-11-23)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-04
 
 ## Popularity
 
-- **Stars**: 7,283 · **Forks**: 533 · **Open issues**: 536 · **Contributors**: 121
+- **Stars**: 7,292 · **Forks**: 535 · **Open issues**: 540 · **Contributors**: 121
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 487 · **Open PRs**: 16 · **Closed issues**: 493 · **Open issues**: 43 · **Commits**: 1801
+- **Releases**: 44 · **Merged PRs**: 488 · **Open PRs**: 16 · **Closed issues**: 494 · **Open issues**: 46 · **Commits**: 1802
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 54 | 11 | 31 | 10 | 64 |
-| last60d | 2026-10-05 | 2 | 126 | 15 | 72 | 13 | 126 |
-| 90d | 2026-09-05 | 3 | 146 | 15 | 74 | 13 | 149 |
-| last180d | 2026-06-07 | 5 | 185 | 15 | 86 | 13 | 187 |
-| 360d | 2025-12-09 | 5 | 198 | 15 | 109 | 15 | 200 |
-| last720d | 2024-12-14 | 5 | 212 | 15 | 130 | 18 | 215 |
+| 30d | 2026-11-05 | 1 | 52 | 11 | 32 | 13 | 65 |
+| last60d | 2026-10-06 | 2 | 125 | 15 | 73 | 15 | 127 |
+| 90d | 2026-09-06 | 3 | 145 | 15 | 75 | 16 | 150 |
+| last180d | 2026-06-08 | 4 | 186 | 15 | 87 | 16 | 188 |
+| 360d | 2025-12-10 | 5 | 199 | 15 | 110 | 18 | 201 |
+| last720d | 2024-12-15 | 5 | 213 | 15 | 131 | 21 | 216 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for trafilatura lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:39:47Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:21:14Z._
