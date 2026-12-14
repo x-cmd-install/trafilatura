@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,336 · **Forks**: 545 · **Open issues**: 548 · **Contributors**: 131
+- **Stars**: 7,341 · **Forks**: 547 · **Open issues**: 550 · **Contributors**: 131
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 498 · **Open PRs**: 20 · **Closed issues**: 501 · **Open issues**: 47 · **Commits**: 1813
+- **Releases**: 44 · **Merged PRs**: 498 · **Open PRs**: 22 · **Closed issues**: 501 · **Open issues**: 49 · **Commits**: 1813
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 36 | 14 | 19 | 11 | 34 |
-| last60d | 2026-10-14 | 1 | 120 | 19 | 72 | 15 | 136 |
-| 90d | 2026-09-14 | 3 | 154 | 20 | 82 | 17 | 156 |
-| last180d | 2026-06-16 | 4 | 194 | 20 | 94 | 17 | 189 |
-| 360d | 2025-12-18 | 5 | 209 | 20 | 116 | 19 | 211 |
-| last720d | 2024-12-23 | 5 | 223 | 20 | 135 | 22 | 227 |
+| 30d | 2026-11-14 | 1 | 36 | 16 | 19 | 13 | 0 |
+| last60d | 2026-10-15 | 1 | 120 | 21 | 72 | 17 | 0 |
+| 90d | 2026-09-15 | 3 | 153 | 22 | 82 | 19 | 0 |
+| last180d | 2026-06-17 | 4 | 192 | 22 | 94 | 19 | 0 |
+| 360d | 2025-12-19 | 5 | 209 | 22 | 116 | 21 | 0 |
+| last720d | 2024-12-24 | 5 | 222 | 22 | 135 | 24 | 226 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for trafilatura lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:44:58Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:40:17Z._
