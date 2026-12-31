@@ -26,13 +26,13 @@ Total: **142,903** lines of code across **222** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.7 / 10**
+Overall score: **6.5 / 10**
 
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Security-Policy** (0/10) — security policy file not detected
 
 ## Source
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,409 · **Forks**: 574 · **Open issues**: 555 · **Contributors**: 138
+- **Stars**: 7,413 · **Forks**: 578 · **Open issues**: 555 · **Contributors**: 138
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 518 · **Open PRs**: 17 · **Closed issues**: 520 · **Open issues**: 35 · **Commits**: 1833
+- **Releases**: 44 · **Merged PRs**: 518 · **Open PRs**: 21 · **Closed issues**: 520 · **Open issues**: 35 · **Commits**: 1833
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 28 | 12 | 16 | 3 | 32 |
-| last60d | 2026-10-31 | 1 | 88 | 16 | 54 | 6 | 104 |
-| 90d | 2026-10-01 | 3 | 161 | 17 | 98 | 8 | 161 |
-| last180d | 2026-07-03 | 4 | 204 | 17 | 110 | 8 | 204 |
-| 360d | 2026-01-04 | 5 | 229 | 17 | 132 | 9 | 231 |
-| last720d | 2025-01-09 | 5 | 241 | 17 | 152 | 11 | 245 |
+| 30d | 2026-12-01 | 0 | 25 | 16 | 16 | 3 | 32 |
+| last60d | 2026-11-01 | 1 | 87 | 20 | 54 | 6 | 104 |
+| 90d | 2026-10-02 | 3 | 159 | 21 | 98 | 8 | 161 |
+| last180d | 2026-07-04 | 4 | 203 | 21 | 110 | 8 | 204 |
+| 360d | 2026-01-05 | 5 | 229 | 21 | 132 | 8 | 231 |
+| last720d | 2025-01-10 | 5 | 241 | 21 | 152 | 11 | 245 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for trafilatura lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:02:53Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:02:55Z._
